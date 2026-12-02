@@ -1,0 +1,4 @@
+Options -Indexes
+<FilesMatch "^(\.env|render\.yaml|docker-compose\.yml|README\.md)$">
+    Require all denied
+</FilesMatch>

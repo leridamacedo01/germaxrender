@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: germax-site
+    runtime: docker
+    plan: free
+    healthCheckPath: /health.php
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_SETUP_KEY
+        generateValue: true

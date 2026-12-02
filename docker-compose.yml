@@ -1,0 +1,30 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: germax
+      POSTGRES_USER: germax
+      POSTGRES_PASSWORD: germax_local_dev
+    volumes:
+      - germax_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U germax -d germax"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  web:
+    build: .
+    ports:
+      - "10000:10000"
+    environment:
+      PORT: 10000
+      DATABASE_URL: postgres://germax:germax_local_dev@db:5432/germax
+      PGSSLMODE: disable
+      ADMIN_SETUP_KEY: local-only-change-this-key
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  germax_db:
