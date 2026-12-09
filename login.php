@@ -10,6 +10,22 @@
     <title>Acesso | GERMAX Administradora de Seguros</title>
 
     <style>
+        .admin {
+    display: block;
+    padding: 16px;
+    margin-top: 15px;
+    border-radius: 7px;
+    background: #B78A3C;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 800;
+    transition: .2s;
+}
+
+.admin:hover {
+    background: #98702f;
+    transform: translateY(-2px);
+}
         :root {
             --preto: #111;
             --dourado: #B78A3C;
@@ -136,6 +152,9 @@
             Entrar como cliente ↗
         </a>
 
+        <a class="admin" href="admin-login.php">
+           Painel do administrador ↗
+        </a>
         <div class="foot">
             GERMAX Administradora de Seguros
         </div>
