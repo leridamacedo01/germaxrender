@@ -1,5 +1,10 @@
 <?php
 require_once __DIR__ . '/includes/auth.php';
+
+exigirAdmin();
+
+<?php
+require_once __DIR__ . '/includes/auth.php';
 exigirAdmin();
 require_once __DIR__ . '/includes/db.php';
 
