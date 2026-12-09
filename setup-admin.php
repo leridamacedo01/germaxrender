@@ -19,7 +19,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     $chave = (string) ($_POST['chave'] ?? '');
     $nome = trim((string) ($_POST['nome'] ?? 'Administrador GERMAX'));
-    $usuario = 'admin123';
+    $usuario = 'ADM123';
     $senha = (string) ($_POST['senha'] ?? '');
 
     if ($total > 0) {
@@ -213,7 +213,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <input
                 type="text"
                 name="usuario"
-                value="admin123"
+                value="ADM123""
                 readonly
             >
 
@@ -226,7 +226,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             >
 
             <button type="submit">
-                Criar administrador
+                Entrar como administrador
             </button>
 
         </form>
